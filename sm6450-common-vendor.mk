@@ -353,7 +353,6 @@ PRODUCT_PACKAGES += \
     libaualgo_azp_component \
     libaualgo_azp_wrapper \
     libaualgo_foundation \
-    libaudio_aidl_conversion_common_ndk_prebuilt \
     libaudio_log_utils \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl \
