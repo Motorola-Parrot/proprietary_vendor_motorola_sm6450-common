@@ -742,13 +742,13 @@ PRODUCT_PACKAGES += \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libSurfaceUtil_jni \
     libdiag_system \
     libdiagatbparser_system \
     libdpmctmgr \
     libdpmfdmgr \
     libdpmframework \
     libdpmtcm \
-    libimscamera_jni \
     libimsmedia_jni \
     libqcc \
     libqcc_file_agent_sys \
@@ -778,7 +778,6 @@ PRODUCT_PACKAGES += \
     EuiccGoogle \
     ImsRcsService \
     QCC \
-    QtiTelephonyService \
     QtiTelephony \
     dpmserviceapp \
     ims \
@@ -940,7 +939,7 @@ PRODUCT_PACKAGES += \
     qccsyshal_aidl-service
 
 PRODUCT_PACKAGES += \
-    system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
+    system_ext_priv-app_ims_lib_arm64_libSurfaceUtil_jni_so \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
     vendor_bin_expat \
     vendor_lib64_libEGL_adreno_so \
